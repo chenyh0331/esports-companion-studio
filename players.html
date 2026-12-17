@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="启航电竞陪玩工作室陪玩师团队：6 位实名认证陪玩师，覆盖 MOBA、射击竞技、语音陪伴与一对一教学，可按类型筛选查看段位、标签与价格。">
+    <meta name="author" content="陈煜华">
+    <title>陪玩师团队 | 启航电竞陪玩工作室</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- ==================== 顶部导航 ==================== -->
+    <header class="site-header">
+        <div class="progress-bar"></div>
+        <div class="container">
+            <nav class="nav">
+                <a class="logo" href="index.html">
+                    <span class="logo-mark">启</span>
+                    <span>启航电竞<small>QIHANG ESPORTS</small></span>
+                </a>
+
+                <ul class="nav-list" id="navList">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a class="active" href="players.html">陪玩师</a></li>
+                    <li><a href="services.html">服务价目</a></li>
+                    <li><a href="gallery.html">工作室图集</a></li>
+                    <li><a href="contact.html">预约联系</a></li>
+                </ul>
+
+                <div class="nav-right">
+                    <a class="btn btn-primary btn-sm" href="contact.html">立即预约</a>
+                    <button class="menu-toggle" type="button" aria-label="展开导航" aria-expanded="false">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==================== 页面头图 ==================== -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="crumb">
+                    <a href="index.html">首页</a> <span>/</span> <span>陪玩师团队</span>
+                </div>
+                <h1>六个人，<span class="grad">六种陪你赢的方式</span></h1>
+                <p>
+                    他们不是「挂着名字的头像」。每一位都要通过身份核验、段位实测和语音试音，
+                    还要在每局结束后被真实打分。下面是他们现在的样子。
+                </p>
+            </div>
+        </section>
+
+        <!-- ==================== 筛选 + 团队列表 ==================== -->
+        <section class="section">
+            <div class="container">
+                <div class="filter-bar" role="group" aria-label="按类型筛选陪玩师">
+                    <button class="filter-btn active" type="button" data-filter="all">全部</button>
+                    <button class="filter-btn" type="button" data-filter="moba">MOBA 竞技</button>
+                    <button class="filter-btn" type="button" data-filter="fps">射击竞技</button>
+                    <button class="filter-btn" type="button" data-filter="voice">语音陪伴</button>
+                    <button class="filter-btn" type="button" data-filter="teach">教学陪练</button>
+                </div>
+
+                <p style="color:#9d95b8; font-size:13.5px; margin-bottom:26px;">
+                    当前可预约 <strong style="color:#22d3ee;" data-result-count>6</strong> 位陪玩师 · 数据每 10 分钟刷新
+                </p>
+
+                <div class="player-grid">
+                    <!-- 1 -->
+                    <article class="p-card reveal" data-tilt data-cat="moba">
+                        <div class="p-media">
+                            <span class="tier">王者 8 星</span>
+                            <img src="images/player1.jpg" alt="陪玩师阿棠的形象照">
+                        </div>
+                        <div class="p-body">
+                            <h3 class="p-name">阿棠 <span class="rate">★ 4.98</span></h3>
+                            <p class="p-role">MOBA · 打野 / 节奏位</p>
+                            <div class="chips">
+                                <span class="chip">控场</span>
+                                <span class="chip">复盘</span>
+                                <span class="chip">耐心</span>
+                            </div>
+                            <div class="p-foot">
+                                <div class="price">￥30<span>/局</span></div>
+                                <a class="btn btn-ghost btn-sm" href="contact.html?plan=上分陪练">预约她</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 2 -->
+                    <article class="p-card reveal d1" data-tilt data-cat="fps">
+                        <div class="p-media">
+                            <span class="tier">巅峰 2400</span>
+                            <img src="images/player2.jpg" alt="陪玩师深夜老K的形象照">
+                        </div>
+                        <div class="p-body">
+                            <h3 class="p-name">深夜老K <span class="rate">★ 4.95</span></h3>
+                            <p class="p-role">FPS · 狙击位 / 场上指挥</p>
+                            <div class="chips">
+                                <span class="chip">枪法</span>
+                                <span class="chip">报点</span>
+                                <span class="chip">沉稳</span>
+                            </div>
+                            <div class="p-foot">
+                                <div class="price">￥28<span>/局</span></div>
+                                <a class="btn btn-ghost btn-sm" href="contact.html?plan=上分陪练">预约他</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 3 -->
+                    <article class="p-card reveal d2" data-tilt data-cat="voice">
+                        <div class="p-media">
+                            <span class="tier">钻石 · 人气</span>
+                            <img src="images/player3.jpg" alt="陪玩师桃子汽水的形象照">
+                        </div>
+                        <div class="p-body">
+                            <h3 class="p-name">桃子汽水 <span class="rate">★ 5.00</span></h3>
+                            <p class="p-role">语音陪伴 · 娱乐局</p>
+                            <div class="chips">
+                                <span class="chip">治愈</span>
+                                <span class="chip">气氛组</span>
+                                <span class="chip">不冷场</span>
+                            </div>
+                            <div class="p-foot">
+                                <div class="price">￥20<span>/局</span></div>
+                                <a class="btn btn-ghost btn-sm" href="contact.html?plan=娱乐局">预约她</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 4 -->
+                    <article class="p-card reveal" data-tilt data-cat="teach">
+                        <div class="p-media">
+                            <span class="tier">大师 · 教练</span>
+                            <img src="images/player4.jpg" alt="陪玩师三七的形象照">
+                        </div>
+                        <div class="p-body">
+                            <h3 class="p-name">三七 <span class="rate">★ 4.97</span></h3>
+                            <p class="p-role">教学陪练 · 中单 / 复盘</p>
+                            <div class="chips">
+                                <span class="chip">一对一</span>
+                                <span class="chip">作业布置</span>
+                                <span class="chip">数据复盘</span>
+                            </div>
+                            <div class="p-foot">
+                                <div class="price">￥45<span>/小时</span></div>
+                                <a class="btn btn-ghost btn-sm" href="contact.html?plan=一对一教学">预约他</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 5 -->
+                    <article class="p-card reveal d1" data-tilt data-cat="moba voice">
+                        <div class="p-media">
+                            <span class="tier">王者 · 双修</span>
+                            <img src="images/player5.jpg" alt="陪玩师 LYN 凛的形象照">
+                        </div>
+                        <div class="p-body">
+                            <h3 class="p-name">LYN 凛 <span class="rate">★ 4.99</span></h3>
+                            <p class="p-role">MOBA · 辅助 / 指挥</p>
+                            <div class="chips">
+                                <span class="chip">冷静</span>
+                                <span class="chip">视野意识</span>
+                                <span class="chip">五排指挥</span>
+                            </div>
+                            <div class="p-foot">
+                                <div class="price">￥32<span>/局</span></div>
+                                <a class="btn btn-ghost btn-sm" href="contact.html?plan=车队五排">预约她</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 6 -->
+                    <article class="p-card reveal d2" data-tilt data-cat="fps">
+                        <div class="p-media">
+                            <span class="tier">传奇 · 突破</span>
+                            <img src="images/player6.jpg" alt="陪玩师小胖的形象照">
+                        </div>
+                        <div class="p-body">
+                            <h3 class="p-name">小胖 <span class="rate">★ 4.90</span></h3>
+                            <p class="p-role">FPS · 突破手 / 拼枪</p>
+                            <div class="chips">
+                                <span class="chip">热血</span>
+                                <span class="chip">破点</span>
+                                <span class="chip">气氛</span>
+                            </div>
+                            <div class="p-foot">
+                                <div class="price">￥24<span>/局</span></div>
+                                <a class="btn btn-ghost btn-sm" href="contact.html?plan=娱乐局">预约他</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 陪玩师守则 ==================== -->
+        <section class="section" style="padding-top: 0;">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">RULES</span>
+                    <h2>想挂牌上岗，<span class="grad">先守这四条</span></h2>
+                    <p>守则写进合同里，也写在每一次接单里。违反任意一条，直接下架处理。</p>
+                </div>
+
+                <div class="grid-4">
+                    <article class="card reveal">
+                        <h3>01 / 只陪练，不代打</h3>
+                        <p>账号始终由玩家本人操作，陪玩师只提供语音指挥与策略建议，绝不登录客户账号。</p>
+                    </article>
+                    <article class="card reveal d1">
+                        <h3>02 / 不主动索要礼物</h3>
+                        <p>所有费用走平台下单，陪玩师不得在局内索要打赏、红包或私下交易。</p>
+                    </article>
+                    <article class="card reveal d2">
+                        <h3>03 / 不评价队友水平</h3>
+                        <p>输赢只复盘自己，不甩锅、不嘲讽。遇到恶意玩家主动屏蔽并报备。</p>
+                    </article>
+                    <article class="card reveal d3">
+                        <h3>04 / 准时是底线</h3>
+                        <p>接单后 3 分钟内必须进房，迟到超过 5 分钟自动转单并扣减信用分。</p>
+                    </article>
+                </div>
+
+                <div class="cta reveal" style="margin-top: 46px;">
+                    <h2>你也可以是我们的<span class="grad">下一位陪玩师</span></h2>
+                    <p>段位达标、声音过关、愿意认真陪人打完一局，都可以来试音。</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="contact.html">报名试音</a>
+                        <a class="btn btn-ghost" href="services.html">查看分成规则</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== 页脚 ==================== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="logo" href="index.html">
+                        <span class="logo-mark">启</span>
+                        <span>启航电竞<small>QIHANG ESPORTS</small></span>
+                    </a>
+                    <p>一家开在南昌的电竞陪玩工作室。我们相信，游戏里最难的不是上分，是有人愿意一直陪你打下去。</p>
+                </div>
+
+                <div>
+                    <h4>站内导航</h4>
+                    <div class="footer-links">
+                        <a href="index.html">首页</a>
+                        <a href="players.html">陪玩师团队</a>
+                        <a href="services.html">服务与价目</a>
+                        <a href="gallery.html">工作室图集</a>
+                        <a href="contact.html">预约与联系</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4>热门服务</h4>
+                    <div class="footer-links">
+                        <a href="services.html">排位上分陪练</a>
+                        <a href="services.html">语音开黑娱乐局</a>
+                        <a href="services.html">新手一对一教学</a>
+                        <a href="services.html">车队五排套餐</a>
+                        <a href="services.html">包夜通宵套餐</a>
+                    </div>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>联系我们</h4>
+                    <span>微信：qihang_service</span>
+                    <span>电话：0791-8888 6666</span>
+                    <span>营业：14:00 — 次日 03:00</span>
+                    <span>地址：南昌市红谷滩区学府大道 66 号 3F</span>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© <span data-year>2026</span> 启航电竞 QIHANG ESPORTS 陪玩工作室 · 本页面为课程作业演示作品</span>
+                <span>《web前端开发技术》期末作品 · 陈煜华 202599013353</span>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-top" type="button" aria-label="返回顶部">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 19V5" />
+            <path d="M5 12l7-7 7 7" />
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+    <script src="js/filter.js"></script>
+</body>
+
+</html>
