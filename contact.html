@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="预约启航电竞陪玩工作室：填写称呼、联系方式与套餐需求，30 秒内为你匹配陪玩师。附工作室地址、营业时间与联系方式。">
+    <meta name="author" content="陈煜华">
+    <title>预约与联系 | 启航电竞陪玩工作室</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- ==================== 顶部导航 ==================== -->
+    <header class="site-header">
+        <div class="progress-bar"></div>
+        <div class="container">
+            <nav class="nav">
+                <a class="logo" href="index.html">
+                    <span class="logo-mark">启</span>
+                    <span>启航电竞<small>QIHANG ESPORTS</small></span>
+                </a>
+
+                <ul class="nav-list" id="navList">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="players.html">陪玩师</a></li>
+                    <li><a href="services.html">服务价目</a></li>
+                    <li><a href="gallery.html">工作室图集</a></li>
+                    <li><a class="active" href="contact.html">预约联系</a></li>
+                </ul>
+
+                <div class="nav-right">
+                    <a class="btn btn-primary btn-sm" href="contact.html">立即预约</a>
+                    <button class="menu-toggle" type="button" aria-label="展开导航" aria-expanded="false">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==================== 页面头图 ==================== -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="crumb">
+                    <a href="index.html">首页</a> <span>/</span> <span>预约与联系</span>
+                </div>
+                <h1>说一句需求，<span class="grad">剩下的交给我们</span></h1>
+                <p>
+                    填完下面这张表，客服会在 3 分钟内联系你确认时间。
+                    不想填表也行，直接加微信同样能约。
+                </p>
+            </div>
+        </section>
+
+        <!-- ==================== 表单 ==================== -->
+        <section class="section">
+            <div class="container">
+                <div class="form-wrap">
+                    <!-- 左：预约表单 -->
+                    <div class="form-card reveal">
+                        <form id="bookingForm" novalidate>
+                            <div class="field">
+                                <label for="name">怎么称呼你 <i>*</i></label>
+                                <input type="text" id="name" name="name" placeholder="例如：小王 / 夜跑的风" autocomplete="name">
+                                <span class="msg"></span>
+                            </div>
+
+                            <div class="field">
+                                <label for="phone">手机号 <i>*</i></label>
+                                <input type="tel" id="phone" name="phone" placeholder="11 位手机号，仅用于联系你" autocomplete="tel" maxlength="11">
+                                <span class="msg"></span>
+                            </div>
+
+                            <div class="field">
+                                <label for="contact">微信号 / 游戏 ID <i>*</i></label>
+                                <input type="text" id="contact" name="contact" placeholder="方便我们直接加你好友">
+                                <span class="msg"></span>
+                            </div>
+
+                            <div class="field">
+                                <label for="plan">想预约的套餐 <i>*</i></label>
+                                <select id="plan" name="plan">
+                                    <option value="">请选择套餐</option>
+                                    <option value="娱乐局">娱乐局 · ￥16/局</option>
+                                    <option value="上分陪练">上分陪练 · ￥30/局</option>
+                                    <option value="车队五排">车队五排 · ￥120/3 局</option>
+                                    <option value="一对一教学">一对一教学 · ￥45/小时</option>
+                                    <option value="包夜通宵">包夜通宵 · ￥288/晚</option>
+                                    <option value="定制陪伴">定制陪伴 · ￥88 起</option>
+                                </select>
+                                <span class="msg"></span>
+                            </div>
+
+                            <div class="field">
+                                <label for="game">常玩的游戏与段位</label>
+                                <input type="text" id="game" name="game" placeholder="例如：MOBA 手游，钻石三，主玩中路">
+                            </div>
+
+                            <div class="field">
+                                <label for="message">需求描述 <i>*</i></label>
+                                <textarea id="message" name="message" maxlength="300"
+                                    placeholder="想约的时间、想找什么样的陪玩师、有什么特别要求，都可以写在这里（至少 10 个字）"></textarea>
+                                <span class="msg"></span>
+                                <p class="form-tip">已输入 <span data-char-count>0</span> / 300 字</p>
+                            </div>
+
+                            <button class="btn btn-primary" type="submit" style="width:100%;">提交预约</button>
+
+                            <div class="form-ok">
+                                预约信息已记录（演示效果）：客服会在 3 分钟内联系你确认时间。
+                                本页面为课程作业作品，表单仅做前端校验演示，不会真实发送数据。
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- 右：联系方式 -->
+                    <aside class="reveal d1">
+                        <div class="info-card">
+                            <h3 style="font-size:19px; margin-bottom:18px;">工作室信息</h3>
+
+                            <div class="info-row">
+                                <span class="k">微信</span>
+                                <span class="v">qihang_service</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="k">电话</span>
+                                <span class="v">0791-8888 6666</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="k">营业</span>
+                                <span class="v">每天 14:00 — 次日 03:00</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="k">地址</span>
+                                <span class="v">南昌市红谷滩区学府大道 66 号 3F</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="k">响应</span>
+                                <span class="v">营业时间内平均 30 秒回复</span>
+                            </div>
+                        </div>
+
+                        <div class="info-card" style="margin-top: 22px;">
+                            <h3 style="font-size:19px; margin-bottom:14px;">预约须知</h3>
+                            <ul style="display:grid; gap:12px; font-size:14px; color:#b9b2cc; line-height:1.8;">
+                                <li>· 首次下单需年满 18 周岁，客服会核验身份；</li>
+                                <li>· 指定陪玩师请提前 2 小时预约，临时单由客服派单；</li>
+                                <li>· 所有费用走线上下单，不支持局内转账；</li>
+                                <li>· 开打前 30 分钟可免费取消，之后取消收取 30% 服务费。</li>
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== 页脚 ==================== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="logo" href="index.html">
+                        <span class="logo-mark">启</span>
+                        <span>启航电竞<small>QIHANG ESPORTS</small></span>
+                    </a>
+                    <p>一家开在南昌的电竞陪玩工作室。我们相信，游戏里最难的不是上分，是有人愿意一直陪你打下去。</p>
+                </div>
+
+                <div>
+                    <h4>站内导航</h4>
+                    <div class="footer-links">
+                        <a href="index.html">首页</a>
+                        <a href="players.html">陪玩师团队</a>
+                        <a href="services.html">服务与价目</a>
+                        <a href="gallery.html">工作室图集</a>
+                        <a href="contact.html">预约与联系</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4>热门服务</h4>
+                    <div class="footer-links">
+                        <a href="services.html">排位上分陪练</a>
+                        <a href="services.html">语音开黑娱乐局</a>
+                        <a href="services.html">新手一对一教学</a>
+                        <a href="services.html">车队五排套餐</a>
+                        <a href="services.html">包夜通宵套餐</a>
+                    </div>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>联系我们</h4>
+                    <span>微信：qihang_service</span>
+                    <span>电话：0791-8888 6666</span>
+                    <span>营业：14:00 — 次日 03:00</span>
+                    <span>地址：南昌市红谷滩区学府大道 66 号 3F</span>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© <span data-year>2026</span> 启航电竞 QIHANG ESPORTS 陪玩工作室 · 本页面为课程作业演示作品</span>
+                <span>《web前端开发技术》期末作品 · 陈煜华 202599013353</span>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-top" type="button" aria-label="返回顶部">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 19V5" />
+            <path d="M5 12l7-7 7 7" />
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+    <script src="js/form.js"></script>
+</body>
+
+</html>
